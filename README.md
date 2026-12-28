@@ -2,6 +2,8 @@
 
 **Autonomous accounts-payable invoice processing: PDF in, reasoned decision out, every stage visible.**
 
+**Live demo:** https://ap-sentinel-invoices.vercel.app (free server, the first visit can take a minute)
+
 AP Sentinel reads a vendor invoice (clean PDF or scan), matches it to a purchase order, checks the money
 to the cent, screens for duplicates and fraud signals, and returns **APPROVED**, **NEEDS_REVIEW** or
 **REJECTED** with a plain-English explanation and, when needed, a ready-to-send vendor email. AP managers
