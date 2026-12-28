@@ -115,7 +115,7 @@ export default function Dashboard() {
 
       <Card className="mt-5">
         <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 px-4 py-3">
-          <div className="flex items-center gap-1.5">
+          <div className="flex flex-wrap items-center gap-1.5">
             <Filter className="mr-1 h-4 w-4 text-slate-400" />
             {FILTERS.map((f) => (
               <button

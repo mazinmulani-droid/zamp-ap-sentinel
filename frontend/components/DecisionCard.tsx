@@ -32,7 +32,7 @@ export default function DecisionCard({ complete, run }: { complete: CompleteEven
   return (
     <Card className={cls("border-l-4 px-5 py-4", accent)}>
       <div className="flex flex-wrap items-start justify-between gap-4">
-        <div className="min-w-0 flex-1">
+        <div className="min-w-0 grow basis-80">
           <div className="flex flex-wrap items-center gap-3">
             <StatusPill status={status} size="lg" />
             {run && (
