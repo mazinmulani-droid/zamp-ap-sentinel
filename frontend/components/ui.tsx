@@ -113,7 +113,7 @@ export function Button({
   title?: string;
 }) {
   const styles = {
-    primary: "bg-slate-900 text-white hover:bg-slate-800",
+    primary: "bg-highlight text-slate-950 hover:brightness-95",
     secondary: "bg-white text-slate-700 ring-1 ring-inset ring-slate-300 hover:bg-slate-50",
     success: "bg-emerald-600 text-white hover:bg-emerald-500",
     danger: "bg-rose-600 text-white hover:bg-rose-500",

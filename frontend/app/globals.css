@@ -3,12 +3,42 @@
 @theme {
   --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  /* Ramp style (see DESIGN.md): warm greys, one highlighter yellow for "active" */
+  --color-slate-50: #f7f5f3;
+  --color-slate-100: #efecea;
+  --color-slate-200: #e5e2df;
+  --color-slate-300: #d3d0cd;
+  --color-slate-400: #85827f;
+  --color-slate-500: #6d6c6b;
+  --color-slate-600: #55534f;
+  --color-slate-700: #3d3b38;
+  --color-slate-800: #262422;
+  --color-slate-900: #1a1919;
+  --color-slate-950: #0c0a08;
+  --color-blue-50: #f8fbd0;
+  --color-blue-200: #dfe96a;
+  --color-blue-300: #cfdb2e;
+  --color-blue-400: #c3cf1c;
+  --color-blue-500: #aab400;
+  --color-blue-600: #3d3b38;
+  --color-blue-700: #3d3b38;
+  --color-blue-800: #262422;
+  --color-indigo-50: #f8fbd0;
+  --color-indigo-200: #dfe96a;
+  --color-indigo-300: #cfdb2e;
+  --color-indigo-400: #c3cf1c;
+  --color-indigo-500: #aab400;
+  --color-indigo-600: #3d3b38;
+  --color-indigo-700: #3d3b38;
+  --color-indigo-800: #262422;
+  --color-highlight: #e4f222;
+  --shadow-sm: 0 0 #0000;
 }
 
 html,
 body {
-  background: #f8fafc;
-  color: #0f172a;
+  background: #f4f2f0;
+  color: #0c0a08;
 }
 
 .num {
@@ -18,8 +48,8 @@ body {
 }
 
 @keyframes pulse-ring {
-  0% { box-shadow: 0 0 0 0 rgba(59, 130, 246, 0.45); }
-  100% { box-shadow: 0 0 0 8px rgba(59, 130, 246, 0); }
+  0% { box-shadow: 0 0 0 0 rgba(228, 242, 34, 0.45); }
+  100% { box-shadow: 0 0 0 8px rgba(228, 242, 34, 0); }
 }
 .pulse-ring { animation: pulse-ring 1.2s ease-out infinite; }
 
