@@ -74,8 +74,8 @@ export default function Sidebar() {
   }
 
   return (
-    <aside className="fixed inset-y-0 left-0 z-20 flex w-60 flex-col border-r border-slate-200 bg-white">
-      <div className="flex items-center gap-2.5 border-b border-slate-100 px-5 py-5">
+    <aside className="border-b border-slate-200 bg-white md:fixed md:inset-y-0 md:left-0 md:z-20 md:flex md:w-60 md:flex-col md:border-b-0 md:border-r">
+      <div className="flex items-center gap-2.5 border-b border-slate-100 px-5 py-3 md:py-5">
         <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-slate-900">
           <ShieldCheck className="h-4.5 w-4.5 text-white" />
         </div>
@@ -85,7 +85,7 @@ export default function Sidebar() {
         </div>
       </div>
 
-      <nav className="flex-1 space-y-0.5 px-3 py-4">
+      <nav className="flex overflow-x-auto px-3 py-2 md:block md:flex-1 md:space-y-0.5 md:py-4">
         {NAV.map(({ href, label, icon: Icon }) => {
           const active = href === "/" ? pathname === "/" : pathname.startsWith(href);
           return (
@@ -93,7 +93,7 @@ export default function Sidebar() {
               key={href}
               href={href}
               className={cls(
-                "flex items-center gap-2.5 rounded-lg px-3 py-2 text-sm font-medium transition",
+                "flex shrink-0 items-center gap-2.5 rounded-lg px-3 py-2 text-sm font-medium transition",
                 active ? "bg-slate-100 text-slate-900" : "text-slate-600 hover:bg-slate-50 hover:text-slate-900",
               )}
             >
@@ -104,7 +104,7 @@ export default function Sidebar() {
         })}
       </nav>
 
-      <div className="space-y-3 border-t border-slate-100 p-4">
+      <div className="hidden space-y-3 border-t border-slate-100 p-4 md:block">
         <div className="rounded-lg bg-slate-50 px-3 py-2 text-[11px] leading-relaxed text-slate-500">
           {offline ? (
             <span className="flex items-center gap-2 text-xs font-medium text-rose-600">

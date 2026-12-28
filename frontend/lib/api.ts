@@ -252,6 +252,8 @@ let lastError: string | null = null;
 const listeners = new Set<Listener>();
 
 function setConnection(c: Connection, err: string | null = null) {
+  // Listeners may call the API again, so repeating the same news would loop forever.
+  if (c === connection && err === lastError) return;
   if (c === "waking" && connection !== "waking") wakingSince = Date.now();
   if (c === "online") wakingSince = null;
   lastError = err;

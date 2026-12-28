@@ -14,9 +14,9 @@ export default function RootLayout({ children }: { children: ReactNode }) {
     <html lang="en">
       <body className="font-sans antialiased">
         <Sidebar />
-        <main className="ml-60 min-h-screen">
+        <main className="min-h-screen md:ml-60">
           <BackendStatusBanner />
-          <div className="mx-auto max-w-[1440px] px-8 py-7">{children}</div>
+          <div className="mx-auto max-w-[1440px] px-4 py-5 md:px-8 md:py-7">{children}</div>
         </main>
       </body>
     </html>
